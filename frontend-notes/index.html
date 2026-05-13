@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>123230156 - Notes</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>My Notes</h1>
+      <div class="form-container">
+        <input type="hidden" id="note-id" />
+        <input
+          type="text"
+          id="judul"
+          placeholder="Masukkan Judul..."
+          required
+        />
+        <textarea
+          id="isi"
+          placeholder="Tulis isi catatan di sini..."
+          rows="4"
+          required
+        ></textarea>
+        <button onclick="saveNote()" id="save-btn">Simpan Catatan</button>
+      </div>
+      <div id="notes-list"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
